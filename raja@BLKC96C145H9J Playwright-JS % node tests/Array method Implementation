@@ -1,0 +1,35 @@
+let array = ["Godwin", "susheel", "Jayasurya", "Ashwin", "sasidhar"]
+array.push("Ramesh")
+array.pop()
+array.shift()
+array.unshift("Srijith")
+console.log(array.includes("susheel"))
+console.log(array.indexOf("Ashwin"))
+console.log(array.join(" "))
+console.log(array.reverse(1))
+console.log(array)
+
+array1 = [18, "Godwin", 333, "susheel", 42, "Jayasurya", 6, "Ashwin", 7, "sasidhar"]
+console.log(array1.sort())
+
+array2 = [18, 333, 42, 6, 7]
+console.log(array2.sort((a, b) => a - b))
+console.log(array2.sort((a, b) => b - a ))
+
+
+OUTPUT:
+braja@BLKC96C145H9J Playwright-JS % node tests/homeassignments.js
+true
+3
+Srijith susheel Jayasurya Ashwin sasidhar
+[ 'sasidhar', 'Ashwin', 'Jayasurya', 'susheel', 'Srijith' ]
+[ 'sasidhar', 'Ashwin', 'Jayasurya', 'susheel', 'Srijith' ]
+[
+  18,         333,
+  42,         6,
+  7,          'Ashwin',
+  'Godwin',   'Jayasurya',
+  'sasidhar', 'susheel'
+]
+[ 6, 7, 18, 42, 333 ]
+[ 333, 42, 18, 7, 6 ]
