@@ -1,0 +1,9 @@
+let num = [56, 78, 90, 23, 80, 76, 43, 66];
+let sum = 0;
+for(let i = 0; i < num.length; i++){
+    sum += num[i];
+}
+console.log(sum);
+
+
+O/P: 512
